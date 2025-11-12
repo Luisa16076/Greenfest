@@ -1,0 +1,360 @@
+/* RESET */
+* { box-sizing: border-box; margin:0; padding:0; }
+
+:root {
+  --beige: #eedcc6;       
+  --green: #6BBF59;      
+  --text-dark: #2f2f28;   
+  --hero-text: #36402e;   
+}
+
+/* TÍTULOS */
+h1, h2, h3, h4, h5, h6 {
+  font-family: 'Montserrat Alternates', sans-serif;
+  font-weight: 700;
+  letter-spacing: 0.5px; 
+  color: var(--text-dark); /* cor padrão dos títulos: escura */
+}
+
+body {
+  font-family: "Inter", sans-serif;
+  background: var(--beige);
+  color: var(--text-dark);
+  line-height: 1.45;
+  -webkit-font-smoothing: antialiased;
+  overflow-x: hidden;
+}
+
+/* HEADER */
+.header {
+  position:fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 100;
+  background: var(--beige);
+  padding: 10px 0;
+  box-shadow: 0 1px 4px rgba(0,0,0,0.05);
+}
+
+.header-inner {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 60px; 
+}
+
+.brand-box {
+  background: var(--green);
+  padding: 10px 16px;
+  border-radius: 12px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 3px 8px rgba(0,0,0,0.08);
+  position: relative;
+  left: -62px; 
+}
+
+.brand-text {
+  font-family: 'Montserrat Alternates', sans-serif; /* mesma fonte que o resto */
+  font-weight: 700;
+  color: var(--beige);
+  letter-spacing: 0.6px;
+  font-size: 18px;
+}
+
+/* NAV */
+.nav a {
+  margin-left: 22px;
+  text-decoration: none;
+  color: var(--text-dark);
+  font-weight: 600;
+  font-size: 15px;
+}
+
+.cta-header {
+  background: transparent;
+  border: 2px solid var(--green);
+  padding: 6px 10px;
+  border-radius: 8px;
+  color: var(--text-dark);
+}
+
+/* HERO */
+.hero {
+  position: relative;
+  max-width: 1200px;
+  margin: 0 auto 100px;
+  border-radius: 14px;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  background: var(--beige);
+  padding: 80px 60px;
+  height: 540px;
+  margin-top: 110px;
+}
+
+.hero-img {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  opacity: 0.65;
+  z-index: 0;
+}
+
+.hero-overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(0,0,0,0.25);
+  z-index: 1;
+}
+
+.hero-content {
+  position: relative;
+  z-index: 2;
+  max-width: 640px;
+  text-align: left;
+  color: var(--beige);
+  padding-left: 20px;
+}
+
+.hero-content h1 {
+  font-family: 'Montserrat Alternates', sans-serif;
+  font-size: 44px;
+  line-height: 1.1;
+  margin-bottom: 16px;
+  color: var(--beige); /* título principal continua em bege */
+}
+
+
+.hero-botao {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-top: 30px;
+}
+
+.main-botao {
+  display: inline-block;
+  background: var(--green);
+  color: var(--beige);
+  padding: 14px 28px;
+  border-radius: 10px;
+  font-weight: 700;
+  text-decoration: none;
+  transition: 0.2s ease;
+}
+
+.main-botao:hover {
+  background: #5aa44b;
+}
+
+.canto {
+  position: absolute;
+  right: 0;
+  bottom: -8px;
+  background: #eedcc6;
+  color: var(--green);
+  padding: 14px 24px;
+  border-top-left-radius: 12px;
+  border-bottom-left-radius: 12px;
+  font-weight: 700;
+  z-index: 3;
+}
+
+
+.band-green {
+  margin: 60px auto;
+  max-width: 1200px;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.band-inner {
+  background: var(--green);
+  color: var(--beige);
+  padding: 60px 40px;
+}
+
+.band-inner h2 {
+  font-family: "Montserrat Alternates", sans-serif;
+  margin-bottom: 25px;
+  font-size: 28px;
+  text-align: center;
+  color: var(--beige); /* título a bege */
+}
+
+
+.grid-3 {
+  display: flex;
+  gap: 25px;
+  justify-content: space-between;
+  margin-top: 25px;
+  flex-wrap: wrap;
+}
+
+.card {
+  flex: 1;
+  min-width: 260px;
+  background: rgba(255,255,255,0.04);
+  padding: 20px;
+  border-radius: 8px;
+}
+
+.card img {
+  width: 70px;
+  height: auto;
+  margin-bottom: 12px;
+}
+
+.card h3 {
+  font-size: 20px;
+  margin-bottom: 12px;
+  color: var(--beige);
+}
+
+.card p {
+  font-size: 15px;
+  line-height: 1.6;
+  text-align: justify;
+}
+
+/* SOBRE */
+.sobre {
+  background-color: #f6ebdb;
+  padding: 100px 0;
+}
+
+.sobre h2 {
+  text-align: center;
+  color: var(--green);
+  font-family: 'Montserrat Alternates', sans-serif;
+  font-size: 28px;
+  margin-bottom: 60px;
+}
+
+.sobre-container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 60px;
+  width: 80%;
+  margin: 0 auto;
+  flex-wrap: wrap;
+}
+
+.sobre-img img {
+  width: 450px;
+  border-radius: 15px;
+  object-fit: cover;
+}
+
+.sobre-texto {
+  max-width: 450px;
+  font-size: 16px;
+  line-height: 1.7;
+  text-align: justify;
+}
+
+
+.inscricao {
+  max-width: 1100px;
+  margin: 60px auto 60px;
+  display: grid;
+  grid-template-columns: 1fr 360px;
+  gap: 40px;
+  padding: 28px;
+  background: #fff7ee;
+  border-radius: 12px;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.04);
+}
+
+.inscricao-left { padding: 6px 8px; }
+.inscricao-right { 
+  padding: 20px; 
+  background: #f6f1e9; 
+  border-radius: 10px;
+}
+
+.inscricao h2 {
+  color: var(--text-dark);
+  font-family: 'Montserrat Alternates', sans-serif;
+  margin-bottom: 12px;
+}
+
+.inscricao .small {
+  color: #666;
+  font-size: 14px;
+  margin-bottom: 18px;
+}
+
+.inscricao-right h3 {
+  margin-bottom: 20px;
+  color: var(--text-dark);
+  font-family: 'Montserrat Alternates', sans-serif;
+}
+
+.inscricao-right p {
+  margin-bottom: 20px;
+  line-height: 1.7;
+}
+
+.inscricao-right .small {
+  margin-top: 25px;
+}
+
+/* FORMULÁRIO */
+.form-basic label {
+  font-weight: 600;
+  font-size: 13px;
+  margin-top: 8px;
+  display: block;
+}
+
+.form-basic input, .form-basic textarea {
+  width: 100%;
+  padding: 10px 12px;
+  border-radius: 8px;
+  border: 1px solid #e2dccf;
+  margin-top: 6px;
+  font-size: 14px;
+}
+
+.btn-submit {
+  margin-top: 12px;
+  background: var(--green);
+  color: var(--beige);
+  border: none;
+  padding: 12px 14px;
+  border-radius: 8px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+/* FOOTER */
+.footer { 
+  margin-top: 20px;
+  padding: 20px 0;
+  text-align: center;
+  color: #666;
+  font-size: 14px;
+}
+
+/* RESPONSIVO */
+@media (max-width: 900px) {
+  .hero { height: 480px; margin-top: 90px; padding: 40px 20px; }
+  .hero-content h1 { font-size: 32px; }
+  .hero-content p { font-size: 16px; }
+  .canto { right: 0; bottom: -12px; }
+  .grid-3 { flex-direction: column; }
+  .sobre { padding: 60px 0; }
+  .inscricao { grid-template-columns: 1fr; }
+}

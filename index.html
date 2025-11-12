@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>GreenFest — Voluntariado</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Montserrat+Alternates:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header class="header">
+    <div class="header-inner">
+      <div class="brand-box">
+        <span class="brand-text">GreenFest</span>
+      </div>
+      <nav class="nav">
+        <a href="#sobre">Sobre</a>
+        <a href="#beneficios">Benefícios</a>
+        <a href="#inscricao" class="cta-header">Contacta-nos</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <img class="hero-img" src="images/arvore.jpg" alt="Imagem do GreenFest">
+      <div class="hero-overlay"></div>
+
+      <div class="hero-content">
+        <h1>Muda o mundo<br>com as tuas mãos!</h1>
+      </div>
+
+      <div class="canto">Quero ser<br><strong>voluntário</strong></div>
+    </section>
+
+    <div class="hero-botao">
+      <a href="#inscricao" class="main-botao">INSCREVE-TE AGORA</a>
+    </div>
+
+  <section id="beneficios" class="band-green">
+    <div class="band-inner">
+      <h2>Porquê ser voluntário no GreenFest?</h2>
+      <div class="grid-3">
+        <div class="card">
+          <img src="images/folha.png" alt="Ícone de crescimento pessoal">
+          <h3>Crescimento pessoal</h3>
+          <p>
+            Como voluntário vais trabalhar em equipa, resolver desafios práticos e aprender a gerir tempo e tarefas em contexto real.
+            Esta experiência acelera a tua autonomia e melhora competências de comunicação.
+          </p>
+        </div>
+
+        <div class="card">
+          <img src="images/mao.png" alt="Ícone de comunidade">
+          <h3>Comunidade</h3>
+          <p>
+            Participar é criar laços: conheces pessoas de diferentes áreas, trocas ideias e construis redes que permanecem depois do festival.
+            O ambiente é colaborativo, formas amizades e descobres projetos novos durante o evento.
+          </p>
+        </div>
+
+        <div class="card">
+          <img src="images/chapeu.png" alt="Ícone de Experiência & certificado ">
+          <h3>Experiência & certificado</h3>
+          <p>
+            Vais ganhar experiência prática e receber um certificado oficial.
+            Esse reconhecimento é útil em candidaturas e demonstra proatividade e responsabilidade.
+            Irás receber uma t-shirt sustentável do nosso festival 
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sobre" id="sobre">
+  <h2>Sobre o GreenFest</h2>
+  <div class="sobre-container">
+    <div class="sobre-img">
+      <img src="images/greenfest.jpg" alt="Pessoas no GreenFest">
+    </div>
+    <div class="sobre-texto">
+      <p>O GreenFest é o maior movimento de sustentabilidade em Portugal. O festival que reúne conferências, workshops, mercados eco, música e atividades práticas para promover estilos de vida sustentáveis. Ao longo dos anos tornou-se numa plataforma para trocar conhecimento, inspirar mudanças e envolver famílias, escolas, empresas e comunidades.</p>
+      <p>O festival é um espaço onde a cidadania ativa encontra soluções concretas, ideal para quem quer aprender, contribuir e viver de forma mais consciente.</p>
+    </div>
+  </div>
+</section>
+  
+  <section id="inscricao" class="inscricao">
+    <div class="inscricao-left">
+      <h2>Inscreve-te como voluntário</h2>
+      <p class="small">Preenche o formulário abaixo!</p>
+
+      <form class="form-basic" onsubmit="return false;">
+        <label for="nome">Nome completo</label>
+        <input id="nome" name="nome" type="text" placeholder="Ex.: Flora Cruz">
+
+        <label for="email">Email</label>
+        <input id="email" name="email" type="email" placeholder="exemplo@mail.com">
+
+        <label for="curso">Curso / Universidade</label>
+        <input id="curso" name="curso" type="text" placeholder="Ex.: Audiovisual e Multimédia">
+
+        <label for="motivacao">Porquê queres ser voluntário? (breve)</label>
+        <textarea id="motivacao" name="motivacao" rows="4" placeholder="Escreve 1–2 frases"></textarea>
+
+        <button class="btn-submit" type="submit">ENVIAR INSCRIÇÃO</button>
+      </form>
+    </div>
+
+    <aside class="inscricao-right">
+      <h3>Como funciona o voluntariado </h3>
+      <p>
+        A Duração típica é de 1–3 dias do festival. Os voluntários trabalham em turnos (manhã / tarde) com pausas programadas.<br>
+        Antes do evento há uma sessão onde explicamos funções, regras e contactos de equipa.<br>
+        Funções: apoio à receção, orientação do público, logística e montagem, apoio a workshops, comunicação nas redes e assistência aos expositores.<br>
+        Após a candidatura, a equipa entra em contacto por email para confirmar disponibilidade e atribuir funções.
+    
+
+      </p>
+
+      <p class="small">
+        Observação: Refeições, transporte, horários são garantidos pela organização do evento.
+      </p>
+    </aside>
+  </section>
+
+
+  <footer class="footer">
+    <div class="footer-inner">
+      <p>© 2025 GreenFest</p>
+      <p><a href="#">Política de privacidade</a> • <a href="#">Contactos</a></p>
+    </div>
+  </footer>
+
+</body>
+</html>
